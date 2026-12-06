@@ -1,3 +1,8 @@
 generate-icons.html
 activetrack-old/
 .kiro/
+.DS_Store
+*.code-workspace
+quick-t.html
+*.log
+.env
